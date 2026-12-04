@@ -1,0 +1,10 @@
+user_pref("network.proxy.type", 1);
+user_pref("network.proxy.http", "127.0.0.1"); user_pref("network.proxy.http_port", 9);
+user_pref("network.proxy.ssl", "127.0.0.1"); user_pref("network.proxy.ssl_port", 9);
+user_pref("network.proxy.no_proxies_on", "127.0.0.1, localhost");
+user_pref("network.proxy.allow_hijacking_localhost", false);
+user_pref("network.dns.disabled", false);
+user_pref("app.update.enabled", false); user_pref("datareporting.policy.dataSubmissionEnabled", false);
+user_pref("toolkit.telemetry.enabled", false); user_pref("network.captive-portal-service.enabled", false);
+user_pref("browser.safebrowsing.malware.enabled", false); user_pref("browser.safebrowsing.phishing.enabled", false);
+user_pref("network.connectivity-service.enabled", false); user_pref("services.settings.server", "http://127.0.0.1:9/");

@@ -1,0 +1,5 @@
+# local build inputs: Peeper snapshots and counts carry original release/file names
+ws/
+rows.json
+__pycache__/
+.superpowers/
