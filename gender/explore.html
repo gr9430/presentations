@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Explore the data · Re-encoding the Kill</title>
 <style>
-:root{--bg:#111;--ink:#fdfdfd;--mute:#828282;--rule:#424242;--accent:rgb(214,24,40);--accent-dark:rgb(160,14,28);
+:root{--bg:#111;--ink:#fdfdfd;--mute:#c8c8c8;--rule:#424242;--accent:rgb(214,24,40);--accent-dark:rgb(160,14,28);
  --o:#8a72f0;--s:#1fa3a3;--b:#e8394d;--mono:'Liberation Mono','Courier New',Consolas,Monaco,'Andale Mono','Ubuntu Mono',monospace}
 *{box-sizing:border-box}html{scroll-snap-type:y mandatory;scroll-behavior:smooth;overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 clamp(1.2rem,2.4vw,2.2rem)/1.45 var(--mono);font-kerning:normal}
@@ -22,13 +22,13 @@ blockquote{margin:.2em 0;padding-left:.8em;border-left:4px solid var(--rule);col
 blockquote.small{font-size:.85em}cite{display:block;font-size:.6em;color:var(--mute);margin-top:.4em;font-style:normal}
 .query{border:2px solid var(--accent);color:var(--accent);padding:.5em .8em;font-size:.7em;border-radius:4px;align-self:flex-start}
 .fig{max-width:100%;display:flex;justify-content:center}.fig svg{width:100%;}.fig img{width:auto;max-width:100%;}.fig svg,.fig img{max-height:68vh;height:auto;object-fit:contain}
-.meme img{max-height:30vh}
+.meme img{max-height:30vh}.calcside{align-items:flex-start}.calcside .calc{flex:0 0 36%}.calcside .calc img{width:100%;height:auto;display:block}.calcside ul{font-size:.85em}
 img{border:3px solid var(--accent)}
 .stills.two{grid-template-columns:repeat(2,1fr);max-width:80%}.stills.two img{aspect-ratio:16/9;object-fit:cover}
 .stills.four{grid-template-columns:repeat(4,1fr)}.stills.four img{aspect-ratio:16/9;object-fit:cover}
 .contact a{margin-right:.6em}
 .dense{gap:.3em;font-size:.85em}.dense p{margin:.2em 0}.limits li{margin:.35em 0}
-.shot img{border-radius:4px}
+.shot img{border-radius:4px;max-height:44vh}
 .cap{color:var(--mute);font-size:.65em}
 .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:2vw;font-size:.55em}.cols ul{margin:0;padding-left:1em}
 .cats span{display:inline-block;padding:.1em .5em;border-radius:4px;margin:.1em .2em;font-weight:700;color:#111}
@@ -46,7 +46,15 @@ ul.big li{margin:.4em 0;font-weight:400}.contact{font-size:.8em}
 .reserve{font-size:.55em;color:var(--mute);text-transform:uppercase;letter-spacing:.3em;margin:0}
 @media (max-width:700px){.stills{grid-template-columns:1fr}.slide{padding:4vh 5vw}table{font-size:.58em}.typed{white-space:normal;animation:none}}
 #timer{position:fixed;left:2vw;bottom:2vh;font:700 1.4em var(--mono);color:var(--accent);cursor:pointer;z-index:9;user-select:none}
-#timer.paused{opacity:.75}#timer.low{color:#fff;background:var(--accent);padding:0 .3em}#timer.done{animation:thermal-cursor 1s infinite}
+#timer.paused{opacity:.75}#timer.low,#timer.over{color:#fff;background:var(--accent);padding:0 .3em}#timer.done{animation:thermal-cursor 1s infinite}
+.qr{display:flex;align-items:center;gap:1.2em;margin-top:.6em}.qrcode{width:min(22vh,180px);background:#fff;border:3px solid var(--accent);line-height:0}
+.qrcode svg{width:100%;height:auto}.qr p{font-size:.7em;color:var(--mute);margin:0}
+.slide img{cursor:zoom-in}
+#lightbox{display:none;position:fixed;inset:0;z-index:20;background:rgba(10,10,10,.96);overflow:auto;padding:3vh 3vw;text-align:center}
+#lightbox.open{display:block}#lightbox img{max-width:100%;max-height:88vh;cursor:zoom-in;border:3px solid var(--accent)}
+#lightbox.full img{max-width:none;max-height:none;width:200%;cursor:zoom-out}#lightbox p{font-size:.5em;color:var(--mute);margin:.5em 0 0}#lightbox p.alt{font-size:.7em;color:var(--ink);max-width:60em;margin:.6em auto 0;text-align:left}
+.side{display:flex;gap:3vw;align-items:center}.side .cover{flex:0 0 auto}.side .cover img{max-height:39.7vh;width:auto;display:block}
+@media (max-width:700px){.side{flex-direction:column}.side .cover img{max-height:25.6vh}}
 @media print{#timer{display:none}.slide{page-break-after:always;min-height:auto}}
 
 body{font-size:16px}.page{max-width:1080px;margin:0 auto;padding:2rem 20px}.page section{margin:2.5rem 0}
